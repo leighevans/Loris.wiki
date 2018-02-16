@@ -1,13 +1,13 @@
 ***
 
-1. [Get in Touch](#1-Loris-Developers-mailing-list)
+1. [Get in Touch](#1-Get-in-Touch-Loris-Developers-mailing-list)
 2. [Reporting Bugs](#2-reporting-bugs)
 3. [Feature Requests](#3-feature-requests)
 4. [Loris Developer Workshops](#4-Loris-developer-workshops)
 
 ***
 
-### 1) Loris Developers mailing list
+### 1) Get in Touch: Loris Developers mailing list
 
 Please feel free to subscribe to the [LORIS Developers mailing list](http://www.bic.mni.mcgill.ca/mailman/listinfo/loris-dev) to ask any LORIS-related questions.
 
