@@ -9,7 +9,7 @@
 
 ***
 
-### <a name="getintouch"></a> 1) Get in Touch: LORIS Developers mailing list 
+### <a name="getintouch"></a> 1) Get in Touch: LORIS Developers Mailing List 
 
 Please feel free to subscribe to the [LORIS Developers mailing list](http://www.bic.mni.mcgill.ca/mailman/listinfo/loris-dev) to ask any LORIS-related questions.
 
