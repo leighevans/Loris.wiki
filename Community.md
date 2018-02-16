@@ -1,9 +1,9 @@
 ***
 
 1. [Get in Touch](#1.LORIS-Developers-mailing-list)
-2. [Reporting Bugs](#reporting-bugs)
-3. [Feature Requests](#feature-requests)
-4. [LORIS Developer Workshops](#LORIS-developer-workshops)
+2. [Reporting Bugs](#2.reporting-bugs)
+3. [Feature Requests](#3.feature-requests)
+4. [LORIS Developer Workshops](#4.LORIS-developer-workshops)
 
 ***
 
