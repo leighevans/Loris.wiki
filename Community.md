@@ -13,7 +13,7 @@
 
 Please feel free to subscribe to the [LORIS Developers mailing list](http://www.bic.mni.mcgill.ca/mailman/listinfo/loris-dev) to ask any LORIS-related questions.
 
-### 2) Reporting Bugs <a name="reportingbugs"></a>
+### <a name="reportingbugs"></a> 2) Reporting Bugs 
 
 Our [GitHub Issues page](https://github.com/aces/Loris/issues) is our designated forum for feedback and issues specific to the codebase.
 
@@ -22,11 +22,11 @@ Our [GitHub Issues page](https://github.com/aces/Loris/issues) is our designated
 If you find a bug, please create an [issue](https://github.com/aces/Loris/issues) that describes where in application the bug occurred, what happened, and what you expected to happen. You can also give the issue the "bug" label.
 If the bug is specific to a module, please start your issue title with the module name. 
 
-### 3) Feature Requests <a name="featurerequests"></a>
+### <a name="featurerequests"></a> 3) Feature Requests 
 
 You can also use the issue tracker to request features or suggest enhancements.
 
-### 4) Development <a name="development"></a>
+### <a name="development"></a> 4) Development 
 
 * If you would like to contribute to the LORIS codebase, please read our [[Contributing Guidelines|https://github.com/aces/Loris/blob/master/CONTRIBUTING.md]], fork our repository and send us a pull request.
 
@@ -37,11 +37,11 @@ If there are any issues with your pull request, please address them and assign i
 
 Please also see links to [Technical documentation](https://github.com/aces/Loris/wiki/Technical) such as the [Front-End Developer guide to LORIS](https://github.com/aces/Loris/blob/master/LORIS_react.README.md) 
 
-### 5) Documentation <a name="documentation"></a>
+### <a name="documentation"></a> 5) Documentation 
 
 If you would like to suggest any improvements to the documentation on the wiki, please send us an [email](#1-Get-in-Touch-Loris-Developers-mailing-list).
 
-### 6) LORIS Developer Workshops <a name="workshops"></a>
+### <a name="workshops"></a> 6) LORIS Developer Workshops 
 
 The Loris Developer Workshops are a series of workshops for Loris developers to explain the technical details of
 Loris to anyone interested.
