@@ -20,5 +20,5 @@ Open datasets available through LORIS projects:
 * [ADNI](http://adni.loni.usc.edu/) (Access request required) 
 * [OMEGA v1.0](https://omega.bic.mni.mcgill.ca/main.php) (Access request required)
 
-_Upcoming: _
+_Upcoming:_
 * At McGill University, the [Montreal Neurological Institute](http://www.mcgill.ca/neuro/open-science-0)'s Open Science platform is under development using LORIS infrastructure.  For more information, see [Das 2017](http://journal.frontiersin.org/article/10.3389/fninf.2016.00053/full)
