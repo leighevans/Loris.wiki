@@ -39,7 +39,7 @@ Please also see links to [Technical documentation](https://github.com/aces/Loris
 
 ### <a name="documentation"></a> 5) Documentation 
 
-If you would like to suggest any improvements to the documentation on the wiki, please send us an [email](#1-Get-in-Touch-Loris-Developers-mailing-list).
+If you would like to suggest any improvements to the documentation on the wiki, please send us an [email](#getintouch).
 
 ### <a name="workshops"></a> 6) LORIS Developer Workshops 
 
