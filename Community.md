@@ -1,9 +1,9 @@
 ***
 
-1. [Get in Touch](#1-LORIS-Developers-mailing-list)
+1. [Get in Touch](#1-Loris-Developers-mailing-list)
 2. [Reporting Bugs](#2-reporting-bugs)
 3. [Feature Requests](#3-feature-requests)
-4. [LORIS Developer Workshops](#4-LORIS-developer-workshops)
+4. [LORIS Developer Workshops](#4-Loris-developer-workshops)
 
 ***
 
@@ -24,7 +24,7 @@ If the bug is specific to a module, please start your issue title with the modul
 
 You can also use the issue tracker to request features or suggest enhancements.
 
-### 4) LORIS Developer Workshops
+### 4) Loris Developer Workshops
 
 The Loris Developer Workshops are a series of workshops for Loris developers to explain the technical details of
 Loris to anyone interested.
