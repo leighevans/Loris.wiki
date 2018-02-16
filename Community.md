@@ -1,6 +1,6 @@
 ***
 
-1. [Get in Touch](#1-Get-in-Touch:-LORIS-Developers-mailing-list)
+1. [Get in Touch](#1-Get-in-Touch-LORIS-Developers-mailing-list)
 2. [Reporting Bugs](#2-reporting-bugs)
 3. [Feature Requests](#3-feature-requests)
 4. [LORIS Developer Workshops](#4-LORIS-developer-workshops)
