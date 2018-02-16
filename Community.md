@@ -7,11 +7,11 @@
 
 ***
 
-### 1. Get in Touch: LORIS Developers mailing list
+### 1) Get in Touch: LORIS Developers mailing list
 
 Please feel free to subscribe to the [LORIS Developers mailing list](http://www.bic.mni.mcgill.ca/mailman/listinfo/loris-dev) to ask any LORIS-related questions.
 
-### 2. Reporting Bugs
+### 2) Reporting Bugs
 
 Our [GitHub Issues page](https://github.com/aces/Loris/issues) is our designated forum for feedback and issues specific to the codebase.
 
@@ -20,11 +20,11 @@ Our [GitHub Issues page](https://github.com/aces/Loris/issues) is our designated
 If you find a bug, please create an [issue](https://github.com/aces/Loris/issues) that describes where in application the bug occurred, what happened, and what you expected to happen. You can also give the issue the "bug" label.
 If the bug is specific to a module, please start your issue title with the module name. 
 
-### 3. Feature requests
+### 3) Feature requests
 
 You can also use the issue tracker to request features or suggest enhancements.
 
-### 4. LORIS Developer Workshops
+### 4) LORIS Developer Workshops
 
 The Loris Developer Workshops are a series of workshops for Loris developers to explain the technical details of
 Loris to anyone interested.
