@@ -1,1 +1,1 @@
-[[Home]] | [About](https://github.com/aces/Loris/wiki/About) | [Community](https://github.com/aces/Loris/wiki/Community) | [Setup](https://github.com/aces/Loris/wiki/Setup) | [Technical](https://github.com/aces/Loris/wiki/Technical)
+[[Home]] | [About](https://github.com/leighevans/Loris/wiki/About) | [Community](https://github.com/leighevans/Loris/wiki/Community) | [Contributing to LORIS](https://github.com/leighevans/Loris/wiki/Contributing-to-LORIS) | 
