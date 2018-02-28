@@ -8,7 +8,9 @@
 
 *The "Latest release" and "Source code" locations:*
 
-![](img/Installing-Loris-After-Installing-Prerequisites/release-latest-zoomed-2.png)
+
+
+[[img/Installing-Loris-After-Installing-Prerequisites/release-latest-zoomed-2.png]]
 
 # Downloading LORIS
 
