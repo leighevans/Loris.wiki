@@ -1,4 +1,3 @@
-# Contributing to LORIS
 If you would like to contribute to the LORIS codebase, please consult our instructions on [Contributing to the Code](#contributing), our [Contributing Guidelines](#guidelines), and our [Code Review Checklist](#codereviewchecklist). Then, you may fork our repository and send us a pull request.
 
 Code is merged after having been reviewed using our Code Review Checklist and tagged with [PassedCodeReview](https://github.com/aces/Loris/pulls?q=is%3Aopen+is%3Apr+label%3APassedCodeReview) and [PassedManualTests](https://github.com/aces/Loris/labels/PassedManualTests). 
