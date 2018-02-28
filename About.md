@@ -1,4 +1,4 @@
-For more information about LORIS, please see the [LORIS website](http://loris.ca).
+For more information about LORIS, please see the [**LORIS website**](http://loris.ca).
 
 ### Open LORIS
 
