@@ -4,7 +4,7 @@ If you would like to contribute to the LORIS codebase, please consult our instru
 Code is merged after having been reviewed using our Code Review Checklist and tagged with [PassedCodeReview](https://github.com/aces/Loris/pulls?q=is%3Aopen+is%3Apr+label%3APassedCodeReview) and [PassedManualTests](https://github.com/aces/Loris/labels/PassedManualTests). 
 The new [Pull Request template (available after 17.0 release)](https://github.com/aces/Loris/blob/master/PULL_REQUEST_TEMPLATE.md) has guidelines for how to submit a contribution. 
 
-If there are any issues with your pull request, please address them and assign it back to the original reviewer.
+_If there are any issues with your pull request, please address them and assign it back to the original reviewer._
 
 ***
 1. [Contributing to the Code](#contributing)
