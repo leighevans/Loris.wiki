@@ -6,6 +6,7 @@ The new [Pull Request template (available after 17.0 release)](https://github.co
 _If there are any issues with your pull request, please address them and assign it back to the original reviewer._
 
 ***
+## Table of Contents
 1. [Contributing to the Code](#contributing)
 2. [Contributing Guidelines](#guidelines)
 3. [Code Review Checklist](#codereviewchecklist)
