@@ -13,7 +13,7 @@ Open datasets available through LORIS projects:
 * [OMEGA v1.0](https://omega.bic.mni.mcgill.ca/main.php) (Access request required)
 
 ###  Video Tutorial Walkthrough 
-This video tutorial walkthrough shows the basic workflow in LORIS:
+This video tutorial walkthrough shows the basic workflow in LORIS
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=HDWC6RUbI6A
 " target="_blank"><img src="http://img.youtube.com/vi/HDWC6RUbI6A/0.jpg" 
