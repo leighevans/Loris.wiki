@@ -34,5 +34,3 @@ Make sure you're ssh'd as `<unix-user>`
 
 [[img/Installing-Loris-After-Installing-Prerequisites/rename-clean-up.png]]
 -->
-
-[[Home]] | [About](https://github.com/leighevans/Loris/wiki/About) | [Community](https://github.com/leighevans/Loris/wiki/Community) | [Contributing to LORIS](https://github.com/leighevans/Loris/wiki/Contributing-to-LORIS) |
