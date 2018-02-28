@@ -8,6 +8,6 @@ This wiki contains documentation targeted to user-administrators and developers 
 
 * **Updating your LORIS?**  [Guidelines for Existing Projects here.](Updating-your-LORIS)
 
-[About](https://github.com/leighevans/Loris/wiki/About)|[Community](https://github.com/leighevans/Loris/wiki/Community)|[Contributing to LORIS](https://github.com/leighevans/Loris/wiki/Contributing-to-LORIS)
-------------- | ------------- | -------------
-Overview of LORIS and its capabilities, description of its modules, license and legal information. | The LORIS open-source community, how to contribute, and how to get in touch. | 
+[About](https://github.com/leighevans/Loris/wiki/About)|[Community](https://github.com/leighevans/Loris/wiki/Community)|[Contributing to LORIS](https://github.com/leighevans/Loris/wiki/Contributing-to-LORIS)|[Getting the Latest Release](https://github.com/leighevans/Loris/wiki/Getting-the-Latest-Release)
+------------- | ------------- | -------------|--------------
+Overview of LORIS and its capabilities, description of its modules, license and legal information. | The LORIS open-source community, reporting issues, how to get in touch, etc. | How to contribute to the code, code review checklist, and other useful guidelines for contributing to LORIS.|How to obtain the latest release of LORIS and downloading LORIS.
