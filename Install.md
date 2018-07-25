@@ -1,1 +1,1 @@
-Install page
+Install pages links
