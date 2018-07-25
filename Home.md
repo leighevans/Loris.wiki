@@ -11,7 +11,7 @@ This wiki contains documentation targeted to user-administrators and developers 
 alt="Loris Video" width="240" height="180" border="10" /></a>
 </p>
 
-[Install](https://github.com/leighevans/Loris/wiki/Install)|[Project Setup](https://github.com/leighevans/Loris/wiki/Project-Setup)|[Module Setup](https://github.com/leighevans/Loris/wiki/Module-Setup)|[API]()|[Contributing to LORIS](https://github.com/leighevans/Loris/wiki/Contributing-to-LORIS)|[Getting the Latest Release](https://github.com/leighevans/Loris/wiki/Getting-the-Latest-Release)
+[Install](https://github.com/leighevans/Loris/wiki/Install)|[Project Setup](https://github.com/leighevans/Loris/wiki/Project-Setup)|[Module Setup](https://github.com/leighevans/Loris/wiki/Module-Setup)|[API](https://github.com/leighevans/Loris/wiki/API)|[Contributing to LORIS](https://github.com/leighevans/Loris/wiki/Contributing-to-LORIS)|[Getting the Latest Release](https://github.com/leighevans/Loris/wiki/Getting-the-Latest-Release)
 ------ | ------ |------ |------ |------ |------|
 Install Info|Project Setup info|Module setup info|API info|How to contribute to the code, code review checklist, and other useful guidelines for contributing to LORIS.|How to obtain the latest release of LORIS and downloading LORIS.
 
