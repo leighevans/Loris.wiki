@@ -2,7 +2,7 @@
 [**LORIS**](http://loris.ca) is an open-source web-accessible database solution for neuroimaging, providing a secure infrastructure to automate the flow of clinical data for complex multi-site neuroimaging studies.
 The **[LORIS website](http://loris.ca)** provides a comprehensive overview of LORIS' features and highlights, including publications and global collaborations.
 
-This wiki contains documentation targeted to user-administrators and developers who are interested in installing, customizing and maintaining an instance of LORIS. Below you will find a video tutorial walkthrough that provides an overview of the basic workflow in LORIS
+This wiki contains documentation targeted to user-administrators and developers who are interested in installing, customizing and maintaining an instance of LORIS. Below you will find a video tutorial walkthrough that provides an overview of the basic workflow in LORIS as well as a menu linking to helpful documentation about LORIS.
 
 ###  Video Tutorial Walkthrough 
 <p align="center">
