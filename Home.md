@@ -1,24 +1,28 @@
-# Welcome to the LORIS Wiki! 
+# Welcome to the LORIS Wiki!
 [**LORIS**](http://loris.ca) is an open-source web-accessible database solution for neuroimaging, providing a secure infrastructure to automate the flow of clinical data for complex multi-site neuroimaging studies.
 The **[LORIS website](http://loris.ca)** provides a comprehensive overview of LORIS' features and highlights, including publications and global collaborations.
 
-This wiki contains documentation targeted to user-administrators and developers who are interested in installing, customizing and maintaining an instance of LORIS.
-
-* **New to LORIS?** 
-    * Follow our [Setup Guide](https://github.com/aces/Loris/wiki/Setup) to install the most recent [LORIS release](https://github.com/aces/Loris/releases). Also check out the [Technical pages](Technical) in this wiki
-
-
-* **Updating your LORIS?**  
-    * [Guidelines for Existing Projects here.](Updating-your-LORIS)
-
+This wiki contains documentation targeted to user-administrators and developers who are interested in installing, customizing and maintaining an instance of LORIS. Below you will find a video tutorial walkthrough that provides an overview of the basic workflow in LORIS
 
 ###  Video Tutorial Walkthrough 
-This video tutorial walkthrough shows the basic workflow in LORIS
-
+<p align="center">
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=HDWC6RUbI6A
 " target="_blank"><img src="http://img.youtube.com/vi/HDWC6RUbI6A/0.jpg" 
 alt="Loris Video" width="240" height="180" border="10" /></a>
+</p>
 
-[Community](https://github.com/leighevans/Loris/wiki/Community)|[Install]()|[Project Setup]()|[Module Setup]()|[Contributing to LORIS](https://github.com/leighevans/Loris/wiki/Contributing-to-LORIS)|[Getting the Latest Release](https://github.com/leighevans/Loris/wiki/Getting-the-Latest-Release)
------- | ------ |------ |------ |------ |-----|
-The LORIS open-source community, reporting issues, how to get in touch, etc. |Install Info|Project Setup info|Module setup info|How to contribute to the code, code review checklist, and other useful guidelines for contributing to LORIS.|How to obtain the latest release of LORIS and downloading LORIS.
+[Install]()|[Project Setup]()|[Module Setup]()|[Contributing to LORIS](https://github.com/leighevans/Loris/wiki/Contributing-to-LORIS)|[Getting the Latest Release](https://github.com/leighevans/Loris/wiki/Getting-the-Latest-Release)
+------ | ------ |------ |------ |------ |
+Install Info|Project Setup info|Module setup info|How to contribute to the code, code review checklist, and other useful guidelines for contributing to LORIS.|How to obtain the latest release of LORIS and downloading LORIS.
+
+_**Get in Touch: LORIS Developers Mailing List**_
+
+For general support and questions or to suggest any improvements to the documentation on the wiki, please feel free to subscribe to the [LORIS Developers mailing list](http://www.bic.mni.mcgill.ca/mailman/listinfo/loris-dev). 
+
+_**Reporting Bugs**_
+
+Our [GitHub Issues page](https://github.com/aces/Loris/issues) is our designated forum for feedback and issues specific to the codebase.
+
+If you find a bug, please create an [issue](https://github.com/aces/Loris/issues) that describes where in application the bug occurred, what happened, and what you expected to happen. You can also give the issue the "bug" label.
+
+If the bug is specific to a module, please start your issue title with the module name. 
