@@ -15,6 +15,19 @@ alt="Loris Video" width="240" height="180" border="10" /></a>
 ------ | ------ |------ |------ |------ |
 Install Info|Project Setup info|Module setup info|How to contribute to the code, code review checklist, and other useful guidelines for contributing to LORIS.|How to obtain the latest release of LORIS and downloading LORIS.
 
+***
+_**LORIS is an open-source software**_
+ 
+It can be freely downloaded and installed anywhere under GPL license for hosting datasets. LORIS is also used by many consortia to host and share datasets.  
+
+Open datasets available through LORIS projects: 
+
+* [ABIDE](https://abide.loris.ca/main.php) : Autism Brain Imaging Data Exchange
+* [ADNI](http://adni.loni.usc.edu/) (Access request required) 
+* [OMEGA v1.0](https://omega.bic.mni.mcgill.ca/main.php) (Access request required)
+
+***
+
 _**Get in Touch: LORIS Developers Mailing List**_
 
 For general support and questions or to suggest any improvements to the documentation on the wiki, please feel free to subscribe to the [LORIS Developers mailing list](http://www.bic.mni.mcgill.ca/mailman/listinfo/loris-dev). 
