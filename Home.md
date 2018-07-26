@@ -13,7 +13,7 @@ alt="Loris Video" width="240" height="180" border="10" /></a>
 
 [Install](https://github.com/leighevans/Loris/wiki/Install)|[Project Setup](https://github.com/leighevans/Loris/wiki/Project-Setup)|[Module Setup](https://github.com/leighevans/Loris/wiki/Module-Setup)|[Contributing to LORIS](https://github.com/leighevans/Loris/wiki/Contributing-to-LORIS)|[Getting the Latest Release](https://github.com/leighevans/Loris/wiki/Getting-the-Latest-Release)
 ------ | ------ |------ |------ |------ |
-Install Info|Project Setup info|Module setup info|How to contribute to the code, code review checklist, and other useful guidelines for contributing to LORIS.|How to obtain the latest release of LORIS and downloading LORIS.
+Install Info - *insert brief info about installing LORIS* |Project Setup *insert brief info about project setup*|Module setup *insert brief info about module setup*|How to contribute to the code, code review checklist, and other useful guidelines for contributing to LORIS.|How to obtain the latest release of LORIS and downloading LORIS.
 
 ***
 _**LORIS is an open-source software**_
